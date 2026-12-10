@@ -1,4 +1,4 @@
-lundi 8h - 10h: mathématiques
+lundi matin 8h - 10h: mathématiques
     15h - 18h : SVT
 mardi 8h - 10h: PCT
     15h - 18h :hist-géo
